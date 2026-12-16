@@ -1,0 +1,45 @@
+name: agenda
+
+on:
+  schedule:
+    # Minutos 7 e 37, fora da hora cheia: a documentação do GitHub diz que o início de cada hora é pico e atrasa o agendador.
+    # Com '*/30', o robô não rodou sozinho nenhuma vez das 13h01 às 14h06 de 06/12/2026.
+    - cron: '7,37 * * * *'
+  workflow_dispatch:
+
+concurrency:
+  group: agenda
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  postar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          # A ponta do main na hora de rodar, não o commit de quando a rodada foi criada:
+          # uma rodada que esperou na fila vê o publicados.json da anterior e não posta a mesma peça de novo.
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Postar o que venceu
+        run: python3 agenda/postar.py
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+      - name: Guardar o registro de publicados
+        if: always()
+        run: |
+          if [ -z "$(git status --porcelain agenda/publicados.json)" ]; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add agenda/publicados.json
+          git commit -m "agenda: publicados"
+          for i in 1 2 3; do
+            git pull --rebase && git push && exit 0
+            sleep 5
+          done
+          exit 1
