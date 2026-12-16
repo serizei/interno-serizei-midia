@@ -10,14 +10,6 @@
   "alt": "Arte da Serizei: Pensar, Lançar, Impulsionar"
  },
  {
-  "id": "2026-12-16-story-01",
-  "quando": "2026-12-16T20:40:00-03:00",
-  "tipo": "story",
-  "imagens": [
-   "agenda/2026-12-16/01-S4-story.jpg"
-  ]
- },
- {
   "id": "2026-12-16-feed-02",
   "quando": "2026-12-16T20:31:00-03:00",
   "tipo": "carrossel",
@@ -32,14 +24,6 @@
   "alt": "Arte da Serizei: Três perguntas do negócio"
  },
  {
-  "id": "2026-12-16-story-02",
-  "quando": "2026-12-16T20:41:00-03:00",
-  "tipo": "story",
-  "imagens": [
-   "agenda/2026-12-16/02-B-story.jpg"
-  ]
- },
- {
   "id": "2026-12-16-feed-03",
   "quando": "2026-12-16T20:32:00-03:00",
   "tipo": "carrossel",
@@ -51,6 +35,22 @@
   ],
   "legenda": "O polvo do nosso símbolo está ali por três motivos.\n\nEle tem três corações, e a Serizei tem três sócios, os três em cada projeto. Ele tem oito braços, cada um cuidando de uma frente, da marca ao sistema, das redes ao tráfego, todos puxando para o mesmo lado. E ele carrega a própria tinta, que é de onde sai cada criação nossa.\n\nDo primeiro traço à expansão. Arraste para ver a história.\n\n#serizei #identidadevisual #branding #aracaju",
   "alt": "Arte da Serizei: Por que um polvo"
+ },
+ {
+  "id": "2026-12-16-story-01",
+  "quando": "2026-12-16T20:40:00-03:00",
+  "tipo": "story",
+  "imagens": [
+   "agenda/2026-12-16/01-S4-story.jpg"
+  ]
+ },
+ {
+  "id": "2026-12-16-story-02",
+  "quando": "2026-12-16T20:41:00-03:00",
+  "tipo": "story",
+  "imagens": [
+   "agenda/2026-12-16/02-B-story.jpg"
+  ]
  },
  {
   "id": "2026-12-16-story-03",
@@ -365,6 +365,24 @@
   ]
  },
  {
+  "id": "2026-12-25-feed-natal",
+  "quando": "2026-12-25T10:00:00-03:00",
+  "tipo": "imagem",
+  "imagens": [
+   "agenda/2026-12-25/natal-post.jpg"
+  ],
+  "legenda": "Feliz Natal, de quem constrói junto com você.\n\nObrigado a cada negócio que confiou na gente em 2026. Hoje a conversa é outra: mesa cheia, gente querida e o trabalho esperando até amanhã.\n\nBoas festas para você, para a sua família e para quem faz o seu negócio andar.\n\n#feliznatal #boasfestas #aracaju #serizei",
+  "alt": "Arte da Serizei: Feliz Natal, com um pinheiro de tinta no lugar do A e a estrela vermelha no topo."
+ },
+ {
+  "id": "2026-12-25-story-natal",
+  "quando": "2026-12-25T10:10:00-03:00",
+  "tipo": "story",
+  "imagens": [
+   "agenda/2026-12-25/natal-story.jpg"
+  ]
+ },
+ {
   "id": "2026-12-25-feed-19",
   "quando": "2026-12-25T19:00:00-03:00",
   "tipo": "carrossel",
@@ -487,6 +505,24 @@
   "tipo": "story",
   "imagens": [
    "agenda/2026-12-30/24-U-story.jpg"
+  ]
+ },
+ {
+  "id": "2026-12-31-feed-ano-novo",
+  "quando": "2026-12-31T10:00:00-03:00",
+  "tipo": "imagem",
+  "imagens": [
+   "agenda/2026-12-31/ano-novo-post.jpg"
+  ],
+  "legenda": "Do primeiro traço à expansão: feliz 2027.\n\nEm 2026 a Serizei ganhou marca nova e o terceiro sócio, e trabalhou com negócios de perfumaria a vaquejada. Cada um deles foi um primeiro traço com a gente, e a gente agradece a confiança.\n\nQue 2027 seja de expansão para o seu negócio. A gente segue por perto.\n\n#feliz2027 #anonovo #aracaju #serizei",
+  "alt": "Arte da Serizei: Feliz 2027, com os algarismos sobre um traço de tinta e um ponto vermelho no fim."
+ },
+ {
+  "id": "2026-12-31-story-ano-novo",
+  "quando": "2026-12-31T10:10:00-03:00",
+  "tipo": "story",
+  "imagens": [
+   "agenda/2026-12-31/ano-novo-story.jpg"
   ]
  },
  {
